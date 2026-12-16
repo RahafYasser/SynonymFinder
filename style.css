@@ -1,0 +1,147 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 650px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background-color: #536dfe;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Section */
+main {
+    padding: 30px;
+}
+
+/* Search Box */
+.search-box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-box h2,
+.result-box h2 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.search-box p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #536dfe;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #536dfe;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3949ab;
+}
+
+/* Results */
+.result-box {
+    background-color: #f8f9ff;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 120px;
+}
+
+#result {
+    color: #555;
+    margin-top: 15px;
+}
+
+#result ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#result li {
+    background-color: #e1e6ff;
+    color: #3949ab;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #f4f6fb;
+    color: #888;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+}

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synonym Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Synonym Finder</h1>
+            <p>Find the perfect synonym for any word!</p>
+        </header>
+
+        <main>
+
+            <div class="search-box">
+
+                <h2>Find Synonyms</h2>
+
+                <p>Enter a word to discover its synonyms.</p>
+
+                <input
+                    type="text"
+                    id="wordInput"
+                    placeholder="Enter a word..."
+                >
+
+                <button id="searchBtn">Search</button>
+
+            </div>
+
+            <div class="result-box">
+
+                <h2>Results</h2>
+
+                <div id="result">
+                    <p>Your synonyms will appear here.</p>
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Synonym Finder © 2026</p>
+        </footer>
+
+    </div>
+
+<script>
+
+    document.getElementById("searchBtn").addEventListener("click", function() {
+
+        let word = document.getElementById("wordInput").value.trim();
+
+        if (word === "") {
+            document.getElementById("result").innerHTML =
+                "<p>Please enter a word!</p>";
+            return;
+        }
+
+        fetch("search.php?word=" + encodeURIComponent(word))
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("result").innerHTML =
+                    "<p>" + data + "</p>";
+            })
+            .catch(error => {
+                document.getElementById("result").innerHTML =
+                    "<p>Error connecting to server!</p>";
+            });
+
+    });
+
+</script>
+
+
+</body>
+</html>

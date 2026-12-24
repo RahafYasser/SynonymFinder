@@ -1,3 +1,5 @@
+#!/bin/bash
+
 if [ -z "$1" ]; then
     echo "Please write a message"
     echo "Example: ./push.sh \"my message\""
